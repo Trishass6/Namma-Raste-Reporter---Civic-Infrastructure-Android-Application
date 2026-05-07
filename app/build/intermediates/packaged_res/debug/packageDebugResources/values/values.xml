@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6B35</color>
+    <color name="accent_dark">#E55A25</color>
+    <color name="background">#F0F4F8</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="gradient_end">#2E5FA3</color>
+    <color name="gradient_start">#1B3A6B</color>
+    <color name="primary">#1B3A6B</color>
+    <color name="primary_dark">#0D2347</color>
+    <color name="primary_light">#2E5FA3</color>
+    <color name="status_in_progress">#1565C0</color>
+    <color name="status_in_progress_bg">#E3F2FD</color>
+    <color name="status_pending">#E65100</color>
+    <color name="status_pending_bg">#FFF3E0</color>
+    <color name="status_resolved">#2E7D32</color>
+    <color name="status_resolved_bg">#E8F5E9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Namma Raste</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="description_hint">e.g. Large pothole near bus stop…</string>
+    <string name="edit_name">Edit Name</string>
+    <string name="feed">Feed</string>
+    <string name="fetching_location">📍 Fetching location…</string>
+    <string name="gallery">Gallery</string>
+    <string name="issue_type">Issue Type</string>
+    <string name="location_unavailable">📍 Location unavailable</string>
+    <string name="logout">Logout</string>
+    <string name="no_reports">No reports yet.\nTap + to report an issue.</string>
+    <string name="profile">Profile</string>
+    <string name="report_issue">Report an Issue</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="tagline">Report. Track. Resolve.</string>
+    <string name="take_photo">Take Photo</string>
+    <style name="Theme.NammaRaste" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.NammaRaste.Splash" parent="Theme.NammaRaste">
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="Widget.NammaRaste.Button" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Widget.NammaRaste.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+    </style>
+</resources>

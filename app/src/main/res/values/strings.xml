@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Namma Raste</string>
+    <string name="tagline">Report. Track. Resolve.</string>
+    <string name="report_issue">Report an Issue</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="feed">Feed</string>
+    <string name="profile">Profile</string>
+    <string name="no_reports">No reports yet.\nTap + to report an issue.</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="gallery">Gallery</string>
+    <string name="fetching_location">📍 Fetching location…</string>
+    <string name="location_unavailable">📍 Location unavailable</string>
+    <string name="issue_type">Issue Type</string>
+    <string name="description_hint">e.g. Large pothole near bus stop…</string>
+    <string name="logout">Logout</string>
+    <string name="edit_name">Edit Name</string>
+</resources>
