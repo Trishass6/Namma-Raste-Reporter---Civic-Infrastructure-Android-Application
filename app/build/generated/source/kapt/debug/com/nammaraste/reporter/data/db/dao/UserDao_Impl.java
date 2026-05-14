@@ -76,7 +76,7 @@ public final class UserDao_Impl implements UserDao {
   }
 
   @Override
-  public Object insertUser(final User user, final Continuation<? super Long> arg1) {
+  public Object insertUser(final User user, final Continuation<? super Long> $completion) {
     return CoroutinesRoom.execute(__db, true, new Callable<Long>() {
       @Override
       @NonNull
@@ -90,12 +90,12 @@ public final class UserDao_Impl implements UserDao {
           __db.endTransaction();
         }
       }
-    }, arg1);
+    }, $completion);
   }
 
   @Override
   public Object updateName(final long id, final String name,
-      final Continuation<? super Unit> arg2) {
+      final Continuation<? super Unit> $completion) {
     return CoroutinesRoom.execute(__db, true, new Callable<Unit>() {
       @Override
       @NonNull
@@ -122,11 +122,11 @@ public final class UserDao_Impl implements UserDao {
           __preparedStmtOfUpdateName.release(_stmt);
         }
       }
-    }, arg2);
+    }, $completion);
   }
 
   @Override
-  public Object getUserByEmail(final String email, final Continuation<? super User> arg1) {
+  public Object getUserByEmail(final String email, final Continuation<? super User> $completion) {
     final String _sql = "SELECT * FROM users WHERE email = ? LIMIT 1";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
     int _argIndex = 1;
@@ -181,11 +181,11 @@ public final class UserDao_Impl implements UserDao {
           _statement.release();
         }
       }
-    }, arg1);
+    }, $completion);
   }
 
   @Override
-  public Object getUserById(final long id, final Continuation<? super User> arg1) {
+  public Object getUserById(final long id, final Continuation<? super User> $completion) {
     final String _sql = "SELECT * FROM users WHERE id = ? LIMIT 1";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
     int _argIndex = 1;
@@ -236,7 +236,7 @@ public final class UserDao_Impl implements UserDao {
           _statement.release();
         }
       }
-    }, arg1);
+    }, $completion);
   }
 
   @NonNull
